@@ -1,3 +1,3 @@
-function hello(name) {
-  console.log("Hello " + name);
+function processInput(userInput) {
+  eval(userInput); // ❌ unsafe
 }
