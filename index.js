@@ -3,5 +3,5 @@ const app = express();
 
 app.get('/test', (req, res) => {
   const userInput = req.query.q;
-  eval(userInput); // 🚨 CodeQL should flag this
+  res.json({ q: userInput ?? '' });
 });
